@@ -995,13 +995,11 @@ footer#footer .brand img {
 
 /*#region formatting*/
 
-article > section{
-
-    padding-top: 30rem;
-    padding-bottom: 30rem
-}
-
 .bigMargin {
+    padding-top: 16rem;
+    padding-bottom: 16rem
+}
+article > section{
     padding-top: 16rem;
     padding-bottom: 16rem
 }
@@ -1915,37 +1913,3 @@ textPath {
 
 
 /* DEBUGG */
-
-/*.full::before ,*/
-/*.container::before{*/
-/*     content: "";*/
-/*    position: absolute;*/
-/*    top: 0;*/
-/*    left: 0;*/
-/*}*/
-
-/*.container::before{*/
-/*    content: "container";*/
-/*    background-color: orange;*/
-/*}*/
-
-/*.full::before {*/
-/*    background-color: #7b1414;*/
-/*    content: "Full";*/
-/*}*/
-
-
-/*.container{*/
-/*    outline: 1px orange dotted;*/
-/*    position: relative;*/
-/*}*/
-
-/*.full {*/
-/*    outline: 1px #7b1414 dotted;*/
-/*        position: relative;*/
-/*}*/
-
-/*.container > *,*/
-/*.full > *{*/
-/*    outline: 3px #7bd694 dashed;*/
-/*}*/

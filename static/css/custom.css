@@ -268,6 +268,10 @@ img {
     max-width: 100%;
 }
 
+img.full{
+    width: 100%;
+}
+
 fieldset {
     border: 1px solid var(--color-lightGrey);
 }
@@ -991,12 +995,17 @@ footer#footer .brand img {
 
 /*#region formatting*/
 
+article > section{
+
+    padding-top: 30rem;
+    padding-bottom: 30rem
+}
+
 .bigMargin {
     padding-top: 16rem;
     padding-bottom: 16rem
 }
 
-article > section,
 .margin {
     padding-top: 8rem;
     padding-bottom: 8rem
@@ -1360,24 +1369,21 @@ body {
 }
 
 .one {
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: 1fr;
 
 }
 
 .two {
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    grid-template-columns: repeat(2,1fr);
 
 }
 
 .three {
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-
-
+    grid-template-columns: repeat(3,1fr);
 }
 
 .four {
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-
+    grid-template-columns: repeat(4,1fr);
 }
 
 .square {

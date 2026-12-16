@@ -268,7 +268,7 @@ img {
     max-width: 100%;
 }
 
-img.full{
+img.full {
     width: 100%;
 }
 
@@ -853,9 +853,9 @@ details.dropdown > :last-child {
     text-align: right;
 }
 
-.text-vertical{
+.text-vertical {
     text-orientation: mixed;
-  writing-mode: vertical-lr;
+    writing-mode: vertical-lr;
 }
 
 .is-vertical-align {
@@ -999,7 +999,8 @@ footer#footer .brand img {
     padding-top: 16rem;
     padding-bottom: 16rem
 }
-article > section{
+
+article > section {
     padding-top: 16rem;
     padding-bottom: 16rem
 }
@@ -1237,7 +1238,7 @@ body {
     bottom: 2rem;
     right: 0;
     left: 0;
-      height: 100%;
+    height: 100%;
 }
 
 #header img {
@@ -1272,9 +1273,9 @@ body {
     /*left: 0;*/
     /*position: absolute;*/
     background: var(--bg-color);
-      padding: 2rem;
-  border-radius: 2rem;
-  position: absolute;
+    padding: 2rem;
+    border-radius: 2rem;
+    position: absolute;
 }
 
 /*#header-content::before {*/
@@ -1372,16 +1373,16 @@ body {
 }
 
 .two {
-    grid-template-columns: repeat(2,1fr);
+    grid-template-columns: repeat(2, 1fr);
 
 }
 
 .three {
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(3, 1fr);
 }
 
 .four {
-    grid-template-columns: repeat(4,1fr);
+    grid-template-columns: repeat(4, 1fr);
 }
 
 .square {
@@ -1493,11 +1494,13 @@ body {
     align-items: center;
     align-content: stretch;
     font-weight: bold;
-    border: 10px solid;
+    /*border: 10px solid;*/
 
     background-color: var(--mid-dark);
 
+  clip-path: shape(from 90.29% 36.63%,curve to 90.29% 63.37% with 100% 50%,line to 75.16% 84.18%,curve to 49.73% 92.45% with 65.45% 97.55%,line to 25.27% 84.5%,curve to 9.55% 62.86% with 9.55% 79.39%,line to 9.55% 37.14%,curve to 25.27% 15.5% with 9.55% 20.61%,line to 49.73% 7.55%,curve to 75.16% 15.82% with 65.45% 2.45%);
 }
+
 
 @keyframes rotating {
     from {
@@ -1510,12 +1513,19 @@ body {
 
 .entries .tag_pro::before {
     content: "Pro";
-    border-color: var(--color-green);
+    /*border-color: var(--color-green);*/
+      --s: calc(100px - 5px); /* adjust to control the size */
+
+  width: var(--s);
+  aspect-ratio: 1;
+  --g:/calc(var(--s)*0.347) calc(var(--s)*0.347) radial-gradient(50% 50%,#000 99%,#0000 101%) no-repeat;
+  mask: calc(50% + var(--s)*0.296) calc(50% + var(--s)*0) var(--g),calc(50% + var(--s)*0.091) calc(50% + var(--s)*0.281) var(--g),calc(50% + var(--s)*-0.239) calc(50% + var(--s)*0.174) var(--g),calc(50% + var(--s)*-0.239) calc(50% + var(--s)*-0.174) var(--g),calc(50% + var(--s)*0.091) calc(50% + var(--s)*-0.281) var(--g),radial-gradient(calc(var(--s)*0.399),#000 99%,#0000 101%) subtract,calc(50% + var(--s)*0.437) calc(50% + var(--s)*0.317) var(--g),calc(50% + var(--s)*-0.167) calc(50% + var(--s)*0.514) var(--g),calc(50% + var(--s)*-0.54) calc(50% + var(--s)*0) var(--g),calc(50% + var(--s)*-0.167) calc(50% + var(--s)*-0.514) var(--g),calc(50% + var(--s)*0.437) calc(50% + var(--s)*-0.317) var(--g);
+
 }
 
 .entries .tag_perso::before {
     content: "Perso";
-    border-color: var(--color-grey);
+    /*border-color: var(--color-grey);*/
 }
 
 
@@ -1805,11 +1815,12 @@ details summary {
     z-index: 1;
 }
 
-.skill-item{
+.skill-item {
     position: relative;
     padding: 2rem 5rem;
 }
-.skill-item:before{
+
+.skill-item:before {
     content: "";
     position: absolute;
     bottom: 0;
@@ -1818,23 +1829,24 @@ details summary {
     top: 50%;
     border: .75rem solid var(--fontColor);
     border-radius: 2rem;
+    z-index: -1;
 }
 
-.skill-item .strong{
+.skill-item .strong {
     font-weight: bold;
 }
 
-.skill-item img{
-      filter: drop-shadow(0px 0px 20px var(--bg-color));
+.skill-item img {
+    filter: drop-shadow(0px 0px 20px var(--bg-color));
 }
 
-.skill-item .h2{
-position: absolute;
-  top: 0;
-  bottom: 0;
-  right: 0;
-  left: 0;
-  word-wrap: break-word;
+.skill-item .h2 {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+    word-wrap: break-word;
 }
 
 .circTxt p {
